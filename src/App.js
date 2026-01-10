@@ -34,7 +34,7 @@ function App() {
       document.body.style.backgroundColor = "#1F2937";
     } else {
       document.documentElement.classList.remove("dark");
-      document.body.style.backgroundColor = "#c5b949ff";
+      
     }
   }, [darkMode]);
 
